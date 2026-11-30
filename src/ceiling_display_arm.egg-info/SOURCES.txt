@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/check_scene.py
+src/judge.py
+src/target_pose.py
+src/view_scene.py
+src/ceiling_display_arm.egg-info/PKG-INFO
+src/ceiling_display_arm.egg-info/SOURCES.txt
+src/ceiling_display_arm.egg-info/dependency_links.txt
+src/ceiling_display_arm.egg-info/requires.txt
+src/ceiling_display_arm.egg-info/top_level.txt
+tests/test_judge.py
+tests/test_target_pose.py

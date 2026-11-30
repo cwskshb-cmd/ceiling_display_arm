@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: ceiling-display-arm
+Version: 0.1.0
+Summary: MuJoCo prototype of a ceiling-mounted display arm driven by virtual face pose
+Requires-Python: >=3.10
+Requires-Dist: mujoco>=3.1
+Requires-Dist: pytest>=8
