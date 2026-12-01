@@ -10,12 +10,12 @@
 |---|---|---|
 | 운영체제 | Windows | 사용 중 |
 | 코드 편집기 | VS Code | 사용 중 |
-| 프로그래밍 언어 | Python | 사용 중; 정확한 버전은 `python --version`으로 확인 |
+| 프로그래밍 언어 | Python | Python 3.14.7 |
 | Python 프로젝트 관리 | 기존 `pyproject.toml`, `pip install -e .` | 기존 프로젝트 실행 방식 |
-| 시뮬레이터 | MuJoCo (Windows에서 실행) | Viewer 실행 확인; 버전 확인 필요 |
+| 시뮬레이터 | MuJoCo (Windows에서 실행) | 4.0.1 |
 | 모델 형식 | MJCF (`.xml`) | `scenes/display_arm.xml` |
-| 로봇 미들웨어 | ROS 2 | **활용 예정**; 배포판/버전 확인 필요 |
-| ROS 2 실행 환경 | Docker 컨테이너 | 활용 예정; 이미지·배포판 확인 필요 |
+| 로봇 미들웨어 | ROS 2 | 	Lyrical |
+| ROS 2 실행 환경 | Docker 컨테이너 | Docker version 29.9.3, build 5457199 |
 | 노드 간 인터페이스 | ROS 2 토픽/메시지 활용 검토 | 세부 타입·주기 미확정 |
 | Windows–Docker 연동 | ROS 2 ↔ MuJoCo 데이터 전달 방식 설계 | **미구현·미검증** |
 | 주요 라이브러리 | NumPy, MuJoCo, pytest 등 필요에 따라 사용 | 실제 버전 추후 기록 |
